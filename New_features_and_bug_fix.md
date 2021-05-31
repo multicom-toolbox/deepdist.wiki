@@ -1,9 +1,9 @@
-### Add an option to install the alignment component of DeepDist (setup_fasta.py)
+### 1. Add an option to install the alignment component of DeepDist (setup_fasta.py)
 
-### Add the scripts of training DeepDist models into the package
+### 2. Add the scripts of training DeepDist models into the package
 
-### Add the function of predicting hydrogen bonds
+### 3. Add the function of predicting hydrogen bonds
 
-### Add the function of predicting residue-residue orientations
+### 4. Add the function of predicting residue-residue orientations
 
-### Add the multiple sequence alignments of CASP14 targets 
+### 5. Add the multiple sequence alignments of CASP14 targets 
